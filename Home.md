@@ -39,6 +39,7 @@ c. Design/ implementation(include screenshots with explanations)
 
 11. short explanation
 ![](https://github.com/irfancheemaa/LAB5/blob/main/screenshots/11.PNG)
+
 d. Video link 
 
 
@@ -46,4 +47,7 @@ d. Video link
 e. Conclusion 
 
    i. What you have learned from the ICP
+- One of the main things I learned in this ICP was how to check for outlier and eliminate them from the dataset. Also, creating Multi linear regression model. 
+
    ii. What the challenge you have faced
+- Had hard time how to eliminate the outliers from the data. But with little bit of research I think I was able to figure it out. 
